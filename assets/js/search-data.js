@@ -30,8 +30,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
+        },{id: "nav-open-source",
+          title: "open source",
           description: "Open-source projects and contributions.",
           section: "Navigation",
           handler: () => {
@@ -55,8 +55,17 @@ ninja.data = [{
           section: "News",},{id: "news-mentoring-two-spar-spring-2026-projects-proving-model-equality-in-zero-knowledge-and-proving-safety-properties-of-guardrail-models",
           title: 'Mentoring two SPAR Spring 2026 projects: Proving Model Equality in Zero-Knowledge and Proving...',
           description: "",
+          section: "News",},{id: "news-released-our-open-source-prover-for-llm-inference-at-sash-it-proves-llama-3-1-8b-inference-at-400-1-100-the-cost-of-serving-against-earlier-estimates-of-10-000-500-000",
+          title: 'Released our open-source prover for LLM inference at SASH. It proves Llama-3.1 8B...',
+          description: "",
           section: "News",},{id: "news-joined-the-singapore-ai-safety-hub-sash-as-tech-lead-for-ai-verification-leading-its-technical-work-on-verifying-ai-systems-i-remain-at-the-university-of-birmingham-and-stay-involved-with-zeroth-research-as-an-associate-member",
           title: 'Joined the Singapore AI Safety Hub (SASH) as Tech Lead for AI Verification,...',
+          description: "",
+          section: "News",},{id: "news-mentoring-a-fellow-on-zero-knowledge-proofs-in-the-pivotal-research-fellowship-london-jan-apr-2027",
+          title: 'Mentoring a fellow on zero-knowledge proofs in the Pivotal Research Fellowship (London, Jan–Apr...',
+          description: "",
+          section: "News",},{id: "news-new-sash-post-cryptography-is-under-threat-is-ai-verification-still-secure-hash-based-proofs-of-inference-stay-secure-systems-on-bn254-and-some-tee-attestation-keys-need-to-migrate",
+          title: 'New SASH post: Cryptography is under threat. Is AI verification still secure? Hash-based...',
           description: "",
           section: "News",},{id: "projects-privacy-preserving-ai-safety-verification",
           title: 'Privacy-preserving AI Safety Verification',
