@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: open source
 description: Open-source projects and contributions.
 nav: true
 nav_order: 4
