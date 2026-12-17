@@ -1,3 +1,14 @@
+@article{zanolini2026resource,
+  title       = {Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion},
+  author      = {Zanolini, Luca and Berrang, Pascal and Tee, Wayne and Crapis, Davide},
+  year        = {2026},
+  keywords    = {secondary},
+  abbr        = {arXiv},
+  bibtex_show = {true},
+  arxiv       = {2612.25954},
+  abstract    = {One approach to verifying how AI compute is used is compute accounting: evidence that a datacenter's accelerators (e.g., GPUs) do only what their operator declares. Cloud customers, decentralised compute networks and parties who sign agreements on AI compute may all want such evidence. Two software-only checks have been proposed. Memory exhaustion times random challenges that an honest accelerator answers by reading its memory, to show that the memory holds only the declared workload. Link exhaustion fills the link into the accelerator with data from the auditor, to leave little bandwidth for bringing in hidden work. The original proposals come without an analysis of their false-positive and false-negative rates. We give a general model of timed memory challenges covering both checks. For each way an adversary may hold the memory, such as in slower storage, compressed, or recomputed on demand, the model lets a challenge state a lower bound on how long a correct answer takes. We show that, when delays have known bounds, a simple deadline test never rejects an honest operator and is optimal against the worst-case adversary, and that challenges at unpredictable times extend detection to part-time cheating. We then analyse concrete challenges for memory and link exhaustion, giving conditions under which they detect missing memory. On an H100 server, timing on the GPU detected offloading of as little as 1% of the data to host memory; timing from another machine was less reliable. An adversary that recomputed cheaply computable data could sometimes evade detection, so guarantees must depend on the hardware's limits and on stored data that is costly to recompute.}
+}
+
 @article{berrang2026zero,
   title       = {Zero-Knowledge Model Checking},
   author      = {Berrang, Pascal and Giacobbe, Mirco and Swales, Jacob and Yang, Xiao},
